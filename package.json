@@ -1,0 +1,17 @@
+{
+  "name": "table-reservation-clients",
+  "private": true,
+  "workspaces": [
+    "booking-widget",
+    "restaurant-console"
+  ],
+  "scripts": {
+    "dev:widget": "npm run dev --workspace=booking-widget",
+    "dev:console": "npm run dev --workspace=restaurant-console",
+    "build": "npm run build --workspace=booking-widget && npm run build --workspace=restaurant-console"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0"
+  }
+}
